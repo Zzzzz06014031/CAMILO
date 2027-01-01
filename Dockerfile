@@ -12,4 +12,4 @@ COPY app.py .
 RUN mkdir -p /data
 ENV DATA_DIR=/data
 
-CMD ["python", "app.py"]
+CMD ["python", "-u", "app.py"]
